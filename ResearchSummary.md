@@ -13,6 +13,7 @@ Guinea March 2014
 Sierra Leone 2004 maybe dec 2015
 Liberia 2008
 Nigeria 2006
+(http://unstats.un.org/unsd/demographic/sources/census/censusdates.htm)
 
 # Emily Meissen
 link here
@@ -26,7 +27,6 @@ link here
 
 #Daniela Velez-Rendon
 Link: http://www.nejm.org/doi/full/10.1056/NEJMoa1411100
-
 Title: Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections
 
 Summary
