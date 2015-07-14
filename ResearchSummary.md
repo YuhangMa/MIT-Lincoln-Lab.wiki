@@ -4,6 +4,8 @@ summary
 
 # Anzhelika Lyubenko
 Some Article summary goes here
+# http://www.bbc.com/news/world-africa-26835233
+has nice graphic for an intro how ebola virus works and general info symptoms etc
 
 # Emily Meissen
 link here
