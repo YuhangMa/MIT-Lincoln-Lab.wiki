@@ -25,4 +25,7 @@ Summary will be here
 link here
 
 #Daniela Velez-Rendon
+Link: http://www.nejm.org/doi/full/10.1056/NEJMoa1411100
+Title: Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections
+
 Summary
