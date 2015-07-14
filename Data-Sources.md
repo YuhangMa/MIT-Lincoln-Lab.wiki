@@ -4,3 +4,19 @@
 
 ## Demographic Data
 * Rather outdated but possible useful (and very detailed) census data available via IPUMS for Sierra Leone (2004) and Liberia (2008) [Available Here](https://international.ipums.org/international-action/samples)
+
+### Census Data Available?
+Guinea March 2014
+Sierra Leone 2004 maybe dec 2015
+Liberia 2008
+Nigeria 2006
+(http://unstats.un.org/unsd/demographic/sources/census/censusdates.htm)
+### From CIA Factbook:
+Guinea 11,474,383 (July 2014 est.)
+Sierra Leone 5,743,725 (July 2014 est.)
+Liberia 4,092,310 (July 2014 est.)
+Nigeria 177,155,754
+
+note: estimates for this country explicitly take into account the effects of excess mortality due to AIDS; this can result in lower life expectancy, higher infant mortality, higher death rates, lower population growth rates, and changes in the distribution of population by age and sex than would otherwise be expected (July 2014 est.)
+
+CIA Fctobook also has estimates of birth and death rates as well as population growth rates, proportions of population by sex and age and other demographic estimates that one might find useful.
