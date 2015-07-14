@@ -8,6 +8,11 @@ Some Article summary goes here
 has nice graphic for an intro how ebola virus works and general info symptoms etc
 # http://www.nationaljournal.com/health-care/four-reasons-why-this-ebola-outbreak-is-different-20140808
 outlines some differences between most current outbreak and the one in 70s
+# Census Data Available?
+Guinea March 2014
+Sierra Leone 2004 maybe dec 2015
+Liberia 2008
+Nigeria 2006
 
 # Emily Meissen
 link here
