@@ -6,5 +6,5 @@ summary
 Some Article summary goes here
 
 # Emily Meissen
-# link here
+link here
 summary of stuff
