@@ -8,6 +8,9 @@ Some Article summary goes here
 has nice graphic for an intro how ebola virus works and general info symptoms etc
 ### http://www.nationaljournal.com/health-care/four-reasons-why-this-ebola-outbreak-is-different-20140808
 outlines some differences between most current outbreak and the one in 70s
+###  J. LEGRAND et al (2007). Understanding the dynamics of Ebola epidemics. Epidemiology and Infection, 135, pp 610-621. doi:10.1017/S0950268806007217. Retrieved on July 14, 2015 from http://journals.cambridge.org/download.php?file=%2FHYG%2FHYG135_04%2FS0950268806007217a.pdf&code=c9879b3e6caf3a1f8a9e7b504bdd5319
+
+
 # Emily Meissen
 link here
 summary of stuff
