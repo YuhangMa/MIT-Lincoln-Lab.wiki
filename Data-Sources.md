@@ -19,4 +19,4 @@ Nigeria 177,155,754
 
 note: estimates for this country explicitly take into account the effects of excess mortality due to AIDS; this can result in lower life expectancy, higher infant mortality, higher death rates, lower population growth rates, and changes in the distribution of population by age and sex than would otherwise be expected (July 2014 est.)
 
-CIA Fctobook also has estimates of birth and death rates as well as population growth rates, proportions of population by sex and age and other demographic estimates that one might find useful.
+CIA Factobook also has estimates of birth and death rates as well as population growth rates, proportions of population by sex and age and other demographic estimates that one might find useful.
