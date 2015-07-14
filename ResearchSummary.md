@@ -20,6 +20,10 @@ link here
 summary of stuff
 
 # Hsuan-Wei Wayne Lee 
+Link: http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/
+
+A nice compartmental flow here. 
+
 Summary will be here
 
 # Yuhang Ma
