@@ -26,3 +26,4 @@ https://insightmaker.com/insight/34879/Ebola-IMSM-2015
 * F = funeral; dead but contagious (may be reduced out)
 * R = removed; dead and underground or recovered
 * beta_I, beta_H, beta_F = infection rates from I/H/F classes
+* can make variables (such as beta_I) functions of levels of US intervention and education
