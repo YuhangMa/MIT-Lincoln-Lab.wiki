@@ -112,8 +112,44 @@ http://currents.plos.org/outbreaks/article/a-model-of-the-2014-ebola-epidemic-in
 http://currents.plos.org/outbreaks/article/temporal-changes-in-ebola-transmission-in-sierra-leone-and-implications-for-control-requirements-a-real-time-modelling-study/
 
 #Daniela Velez-Rendon
-* [Title: Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections]
+* [Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections]
 (http://www.nejm.org/doi/full/10.1056/NEJMoa1411100)
+
+Ebola virus disease (EVD): spreads through contact with the body fluids of symptomatic patients. Can be stop by early diagnosis, isolation, care, infection control and safe burial.
+
+Diagnosis:
+a)	High fever + contact with suspected, probable or confirmed Ebola case
+b)	High fever and at least 3 symptoms (headache, vomiting, anorexia or loss of appetite, diarrhea, lethargy, stomach pain, aching muscles or joints, difficulty swallowing, breathing difficulties or hiccupping)
+c)	Unexplainable bleeding
+d)	Unexplained death cause
+
+Dec. 2013: Began EVD in Guinea
+Mar 23/14: Outbreak in Guinea
+Aug. 8/ 14: Public Health Emergency of international concern 
+Methods:
+-	Sept 14/14: 4507 probable and confirmed cases 2296 deaths in Guinea, Liberia, Nigeria, Senegal and Sierra Leone.
+-	Goal: To analyze 3343 confirmed and 667 probable Ebola cases
+-	
+-	Case fatality rate: % of fatal EVD cases among reported cases with a known definitive clinical outcome
+-	Time periods:
+o	Incubation period: time between infection and the onset of the symptoms
+o	Interval from symptom onset to hospitalization (indicative of infectious period in community)
+o	Interval from hospital admission to death
+o	Interval from hospital admission to discharge
+o	Serial interval: the interval between disease onset in an index case patient and disease onset in a person infected by that index case patient; and the generation time, which is the time between infection in an index case patient and infection in a patient infected by that index case patient (required to estimate the reproduction number, or R, of the epidemic).
+
+-	Ro: Average number of secondary cases that arise when one primary case is introduced into an uninfected population
+-	Ro> 1  Infection may spread in the population and rate of spread is higher with increasingly Ro values
+-	
+-	Doubling time: Estimated on the basis of the reproduction number and serial interval
+-	After exponential growth (infection is established)  # of people at risk decrease from max Ro to a smaller net reproduction number Rt
+-	Rt<1  infection cannot be sustained.
+
+
+Results:
+-	Age: 14 to 44 (Male: 49.9%, fatality rate: 70.8%)
+-	Incubation period: 11.4 days and Serial interval: 15.3 days, both of them were similar to previous outbreaks.
+-	Initial period: Exponential growth
 
 
 
