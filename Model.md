@@ -1,1 +1,1 @@
-<IFRAME SRC="//InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1" TITLE="Embedded Insight" width=600 height=420></IFRAME>
+InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1
