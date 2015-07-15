@@ -88,9 +88,10 @@ http://currents.plos.org/outbreaks/article/modeling-the-2014-ebola-virus-epidemi
 
 1. Agent-based simulation:
 An agent-­based model to investigate the epidemic dynamics of Ebola virus disease (EVD) in Liberia and Sierra Leone from May 27 to December 21, 2014
-2. Use Watts and Strogatz small world network
-3. Equation free approach
-4. Monte Carlo method
+2. Agents can be in one of the following six discrete states:Susceptible (S) , Exposed ￼(E) , Infected ￼(I) , Dead of the disease but not yet buried ￼(DI) , and Dead of the disease and safely buried ￼(DB), Recovered (R). 
+3. Use Watts and Strogatz small world network
+4. Equation free approach
+5. Monte Carlo method
 
 ### Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia (2014)
 http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/ 
