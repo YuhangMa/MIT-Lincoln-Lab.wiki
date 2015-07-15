@@ -103,6 +103,14 @@ http://www.thelancet.com/pdfs/journals/laninf/PIIS1473-3099%2814%2971074-6.pdf
 
 http://www.eurosurveillance.org/images/dynamic/EE/V19N42/art20936.pdf
 
+### A Model of the 2014 Ebola Epidemic in West Africa with Contact Tracing (2015)
+
+http://currents.plos.org/outbreaks/article/a-model-of-the-2014-ebola-epidemic-in-west-africa-with-contact-tracing-2/
+
+### Temporal Changes in Ebola Transmission in Sierra Leone and Implications for Control Requirements: a Real-time Modelling Study (2015)
+
+http://currents.plos.org/outbreaks/article/temporal-changes-in-ebola-transmission-in-sierra-leone-and-implications-for-control-requirements-a-real-time-modelling-study/
+
 #Daniela Velez-Rendon
 Link: http://www.nejm.org/doi/full/10.1056/NEJMoa1411100
 Title: Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections
