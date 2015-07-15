@@ -12,7 +12,7 @@ outlines some differences between most current outbreak and the one in 70s
 
 
 # Emily Meissen
-link here
+### Ebola virus: from discovery to vaccine (2003) http://www.nature.com/nri/journal/v3/n8/full/nri1154.html
 summary of stuff
 
 # Hsuan-Wei Wayne Lee 
