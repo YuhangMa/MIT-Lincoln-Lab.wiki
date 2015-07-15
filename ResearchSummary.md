@@ -17,9 +17,9 @@ This is a report prepared by the Library of Congress especially for Congress. It
 
 
 # Anzhelika Lyubenko
-Some Article summary goes here
 ### http://www.bbc.com/news/world-africa-26835233
-has nice graphic for an intro how ebola virus works and general info symptoms etc
+has nice graphic for an intro how ebola virus works and general info symptoms etc. Mostly, Wayne's TED Talk covers this 
+
 ### Novack S. Four Reasons Why This Ebola Outbreak Is Different. National Journal. Retrieved on July 14, 2015 from  http://www.nationaljournal.com/health-care/four-reasons-why-this-ebola-outbreak-is-different-20140808
 Contributing Reasons:
 1. This is the first time an Ebola outbreak has occurred in West African countries. 
