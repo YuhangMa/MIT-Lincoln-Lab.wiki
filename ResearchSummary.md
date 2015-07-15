@@ -33,3 +33,10 @@ Link: http://www.nejm.org/doi/full/10.1056/NEJMoa1411100
 Title: Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections
 
 Summary
+
+#Nara Yoon
+Link: http://onlinelibrary.wiley.com/doi/10.1111/j.1541-0420.2006.00609.x/full
+
+A nice compartmental flow here.
+
+Summary will be here
