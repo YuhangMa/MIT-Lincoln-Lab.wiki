@@ -135,11 +135,11 @@ Aug. 8/ 14: Public Health Emergency of international concern
 - Goal: To analyze 3343 confirmed and 667 probable Ebola cases
 - Case fatality rate: % of fatal EVD cases among reported cases with a known definitive clinical outcome
 - Time periods:
-1. Incubation period: time between infection and the onset of the symptoms
-2. Interval from symptom onset to hospitalization (indicative of infectious period in community)
-3. Interval from hospital admission to death
-4. Interval from hospital admission to discharge
-5. Serial interval: the interval between disease onset in an index case patient and disease onset in a person infected by that index case patient; and the generation time, which is the time between infection in an index case patient and infection in a patient infected by that index case patient (required to estimate the reproduction number, or R, of the epidemic).
+1)Incubation period: time between infection and the onset of the symptoms
+2) Interval from symptom onset to hospitalization (indicative of infectious period in community)
+3) Interval from hospital admission to death
+4) Interval from hospital admission to discharge
+5) Serial interval: the interval between disease onset in an index case patient and disease onset in a person infected by that index case patient; and the generation time, which is the time between infection in an index case patient and infection in a patient infected by that index case patient (required to estimate the reproduction number, or R, of the epidemic).
 
 -	Ro: Average number of secondary cases that arise when one primary case is introduced into an uninfected population
 -	Ro> 1 --> Infection may spread in the population and rate of spread is higher with increasingly Ro values
