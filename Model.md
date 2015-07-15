@@ -1,1 +1,1 @@
-(InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
+[link](InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
