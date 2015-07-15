@@ -1,0 +1,24 @@
+## Group 1:
+* SEIRHD model (R = removed which includes alive or dead but still infected; D = dead and still infected and relevant)
+* Cummunity/hospital/burial have different transfer rates
+
+## Group 2:
+* Method of transfer (coughing vs. fluid)
+* Probability of transfer (if I touch your fluid, will I get Ebola?)
+* Population size/density
+* Amount of travel (length of time, destinations, local travel, mode of travel)
+* Connectedness (physical proximity)
+* Length of time Ebola remains in deceased
+* Rate of recovery
+* Rate of death (natural and infected)
+* Rate of diagnosis (and accuracy)
+* Rate of hospitalization
+* Capacity of hospital
+* Wealth, local government
+* Interaction with infected animals (and possibly rate of infection for animals)
+* Household size
+* "Belief" rate
+* Cleanliness
+* International help
+* Following protocols
+* Access to healthcare, lack of ambulances
