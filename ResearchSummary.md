@@ -1,6 +1,20 @@
-# Christian Gunning
-# http://www.sciencedirect.com/science/article/pii/S1569190X14000513
-summary
+## Christian Gunning
+
+* [Insight Maker: A general-purpose tool for web-based modeling & simulation](http://www.sciencedirect.com/science/article/pii/S1569190X14000513)
+
+This paper contains an extraordinarily good high-level overviews of the "art" of building dynamic simulations. It describes the relative merits of ODE based versus agent based simulations, and includes an overview of optimization, sensitivity analysis, and stochasticity in dynamical simulations.  It's discussion of trade-offs is particularly good.  Check out the figures in the first few pages!
+
+While reading this paper, I kept wishing that I'd had Insight Maker during my undergraduate or graduate course work as a tool to build simple simulations (I did use similar tools that were closed source, inflexible, and poorly written - no fun at all).  I see value in Insight Maker both as an educational tool, and as a rapid prototyping tool to allow rapid model exploration.
+
+The Insight Maker designers have clearly done their homework - all design decisions are clearly explained and thoroughly justified, with the end goal of providing maximum flexibility to the maximum number of users.  Engine is written in pure HTML, CSS, and ECMAScript (aka javascript, henceforth JS).  Extensive browser optimization of JS means that execution speed is also very fast, perhaps approaching python.  User code can also be written in JS, allowing arbitrarily complex models.  A simple Euler ODE solver is built in, as are standard probability distribution functions.
+
+* [The 2014 Ebola Outbreak: International and
+U.S. Responses (pdf)](http://digital.library.unt.edu/ark:/67531/metadc463435/m1/1/high_res_d/R43697_2014Aug26.pdf)
+
+This is a report prepared by the Library of Congress especially for Congress. It contains a high level overview of the socioeconomic background of the affected African countries, including health systems, geography, and transportation.  It also includes a summary of aid organization intervention.   Very nice summary figures, highly recommended to look over.
+
+***
+
 
 # Anzhelika Lyubenko
 Some Article summary goes here
