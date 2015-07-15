@@ -109,6 +109,8 @@ reports
 
 http://www.eurosurveillance.org/images/dynamic/EE/V19N42/art20936.pdf
 
+To assess the effect of travel restrictions on the risk of case importation, the paper compared the international spread of the EVD epidemic obtained from numerical simulations of the Global Epidemic and Mobility Model(GLEAM) with and without the travel reductions. 
+
 ### A Model of the 2014 Ebola Epidemic in West Africa with Contact Tracing (2015)
 
 http://currents.plos.org/outbreaks/article/a-model-of-the-2014-ebola-epidemic-in-west-africa-with-contact-tracing-2/
