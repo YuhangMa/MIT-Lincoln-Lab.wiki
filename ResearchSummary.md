@@ -112,10 +112,12 @@ http://currents.plos.org/outbreaks/article/a-model-of-the-2014-ebola-epidemic-in
 
 http://currents.plos.org/outbreaks/article/temporal-changes-in-ebola-transmission-in-sierra-leone-and-implications-for-control-requirements-a-real-time-modelling-study/
 
+***
 #Daniela Velez-Rendon
 * [Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections]
 (http://www.nejm.org/doi/full/10.1056/NEJMoa1411100)
 
+###Introduction:
 Ebola virus disease (EVD): spreads through contact with the body fluids of symptomatic patients. Can be stop by early diagnosis, isolation, care, infection control and safe burial.
 
 Diagnosis:
@@ -127,16 +129,17 @@ d)	Unexplained death cause
 Dec. 2013: Began EVD in Guinea
 Mar 23/14: Outbreak in Guinea
 Aug. 8/ 14: Public Health Emergency of international concern 
-Methods:
+
+### Methods:
 - Sept 14/14: 4507 probable and confirmed cases 2296 deaths in Guinea, Liberia, Nigeria, Senegal and Sierra Leone.
 - Goal: To analyze 3343 confirmed and 667 probable Ebola cases
--	Case fatality rate: % of fatal EVD cases among reported cases with a known definitive clinical outcome
--	Time periods:
-o	Incubation period: time between infection and the onset of the symptoms
-o	Interval from symptom onset to hospitalization (indicative of infectious period in community)
-o	Interval from hospital admission to death
-o	Interval from hospital admission to discharge
-o	Serial interval: the interval between disease onset in an index case patient and disease onset in a person infected by that index case patient; and the generation time, which is the time between infection in an index case patient and infection in a patient infected by that index case patient (required to estimate the reproduction number, or R, of the epidemic).
+- Case fatality rate: % of fatal EVD cases among reported cases with a known definitive clinical outcome
+- Time periods:
+1. Incubation period: time between infection and the onset of the symptoms
+2. Interval from symptom onset to hospitalization (indicative of infectious period in community)
+3. Interval from hospital admission to death
+4. Interval from hospital admission to discharge
+5. Serial interval: the interval between disease onset in an index case patient and disease onset in a person infected by that index case patient; and the generation time, which is the time between infection in an index case patient and infection in a patient infected by that index case patient (required to estimate the reproduction number, or R, of the epidemic).
 
 -	Ro: Average number of secondary cases that arise when one primary case is introduced into an uninfected population
 -	Ro> 1 --> Infection may spread in the population and rate of spread is higher with increasingly Ro values
@@ -145,14 +148,20 @@ o	Serial interval: the interval between disease onset in an index case patient a
 -	Rt<1 --> Infection cannot be sustained.
 
 
-Results:
--	Age: 14 to 44 (Male: 49.9%, fatality rate: 70.8%)
--	Incubation period: 11.4 days and Serial interval: 15.3 days, both of them were similar to previous outbreaks.
--	Initial period: Exponential growth
+###Results:
+- Age: 14 to 44 (Male: 49.9%, fatality rate: 70.8%)
+- Incubation period: 11.4 days and Serial interval: 15.3 days, both of them were similar to previous outbreaks.
+- Initial period: Exponential growth
+Ro:  G = 1.71, L = 1.83, SL = 2.02
+R:   G = 1.81, L = 1.51, SL = 1.38
+Doubling times: G = 15.7, L = 23.6, SL = 30.2
+Assuming no change by Nov. 2/14, cumulative cases: confirmed + probable: G = 5740, L = 9890, SL = 5000
 
+###Conclusion:
+- Rapid dissemination of the infection -->  Guinea, Liberia and Sierra Leone are highly interconnected, high cross-border traffic at the epicenter and easy connections by road between rural towns and villages and between densely populated national capitals.
+- Without drastic improvements in control measurements, the number of cases of/ deaths from EVD are expected to continue increasing from hundreds to thousands per week in the coming months
+***
 
-
-Summary
 
 #Nara Yoon
 Link: http://onlinelibrary.wiley.com/doi/10.1111/j.1541-0420.2006.00609.x/full
