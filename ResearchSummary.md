@@ -81,8 +81,10 @@ The emergence of a *new* Ebola strain in Guinea. Different strains appear to hav
 ### Modeling the 2014 Ebola Virus Epidemic (2015)
 http://currents.plos.org/outbreaks/article/modeling-the-2014-ebola-virus-epidemic-agent-based-simulations-temporal-analysis-and-future-predictions-for-liberia-and-sierra-leone/
 
-1. Agent-based simulation
-2. Equation free approach
+1. Agent-based simulation:
+An agent-­based model to investigate the epidemic dynamics of Ebola virus disease (EVD) in Liberia and Sierra Leone from May 27 to December 21, 2014
+2. Use Watts and Strogatz small world network
+3. Equation free approach
 
 ### Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia (2014)
 http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/ 
