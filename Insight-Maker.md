@@ -6,6 +6,8 @@ https://insightmaker.com/insight/22153/EVD-Model
 
 https://insightmaker.com/insight/34871/Test
 
+https://insightmaker.com/insight/16258/Wine-Model
+
 ### Usernames:
 * Hanmyo
 * dvelez3 
