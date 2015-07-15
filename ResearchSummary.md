@@ -95,12 +95,13 @@ https://www.youtube.com/watch?v=1AKsmo6NlOg
 https://www.youtube.com/watch?v=UMMwgvLmN-M
 
 # Yuhang Ma
-### Spatiotemporal spread of the 2014 outbreak of Ebola virus disease in Liberia and the effectiveness of non-pharmaceutical interventions: a computational modelling analysis
-Link: http://www.thelancet.com/pdfs/journals/laninf/PIIS1473-3099%2814%2971074-6.pdf
+### Spatiotemporal spread of the 2014 outbreak of Ebola virus disease in Liberia and the effectiveness of non-pharmaceutical interventions: a computational modelling analysis(2015)
 
-### Assessing the impact of travel restrictions on international spread of the 2014 West African Ebola
-epidemic
-Link: http://www.eurosurveillance.org/images/dynamic/EE/V19N42/art20936.pdf
+http://www.thelancet.com/pdfs/journals/laninf/PIIS1473-3099%2814%2971074-6.pdf
+
+### Assessing the impact of travel restrictions on international spread of the 2014 West African Ebola epidemic(2014)
+
+http://www.eurosurveillance.org/images/dynamic/EE/V19N42/art20936.pdf
 
 #Daniela Velez-Rendon
 Link: http://www.nejm.org/doi/full/10.1056/NEJMoa1411100
