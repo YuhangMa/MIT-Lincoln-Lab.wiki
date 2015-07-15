@@ -20,6 +20,11 @@ Brief history of Ebola from 1976. Mentions the different strains/species that ha
 http://www.sciencemag.org/content/314/5805/1564?intcmp=collection-ebola  
 Gives an example of the apes/gorillas dying from Ebola -- similarly high fatality rate to humans.
 
+### Fruit bats as reservoirs of Ebola virus (2005)
+http://www.nature.com/nature/journal/v438/n7068/abs/438575a.html  
+Captured animals to look for an Ebola virus carrier -- identified 3 bat species.
+
+
 # Hsuan-Wei Wayne Lee 
 
 A nice compartmental flow here.
