@@ -1,3 +1,8 @@
+### Modeling the propagation of social response during a disease outbreak
+http://rsif.royalsocietypublishing.org/content/royinterface/12/104/20141105.full.pdf  
+* Perceived risk (and hence reaction) may be inflated from actual risk.
+* 
+
 ## Christian Gunning
 
 * [Insight Maker: A general-purpose tool for web-based modeling & simulation](http://www.sciencedirect.com/science/article/pii/S1569190X14000513)
