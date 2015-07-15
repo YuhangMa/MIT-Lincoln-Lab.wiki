@@ -35,9 +35,7 @@ The Path of the Ebola Virus Outbreak
 
 https://www.youtube.com/watch?v=1AKsmo6NlOg
 
-An online SEIR model solver!!
-Type in the parameters and it's easy to see the plot. 
-http://www.public.asu.edu/~hnesse/classes/seir.html
+
 
 # Yuhang Ma
 link here
