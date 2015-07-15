@@ -21,8 +21,12 @@ outlines some differences between most current outbreak and the one in 70s
 - This paper also has data (pulled from other papers) of number of cases and case fatality ratio for all 14 recorded outbreaks of Ebola
 - Previous research mentions compartmental model and chain binomial model; both estimate R0, basic reproduction number (one has the value of ; another the value of )
 - Contribution of this paper: R0 is different based on the setting so let us consider burial, hospital and community transitions so we can see how to better prevent the spread of the disease 
-- 
-
+- Use Stochastic Compartmental Model
+- Preventive Measures for previous outbreaks:
+-- burials are done by Red Cross
+-- isolation 
+-- gloves distributed to households
+-- education
 
 # Emily Meissen
 ### Ebola virus: from discovery to vaccine (2003)
