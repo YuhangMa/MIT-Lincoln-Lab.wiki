@@ -24,6 +24,13 @@ Gives an example of the apes/gorillas dying from Ebola -- similarly high fatalit
 http://www.nature.com/nature/journal/v438/n7068/abs/438575a.html  
 Captured animals to look for an Ebola virus carrier -- identified 3 bat species.
 
+### The ecology of Ebola virus (2007)
+http://www.sciencedirect.com/science/article/pii/S0966842X07001503  
+Didn't read it, but short and sweet.
+
+### Emergence of Zaire Ebola Virus Disease in Guinea (2014)
+http://www.nejm.org/doi/full/10.1056/NEJMoa1404505  
+The emergence of a *new* Ebola strain in Guinea. Different strains appear to have different fatality rates (see my first link as well, page 1). Discusses the beginning events of March 2014. Assumed started from an animal and chained transmissions from human to human since December 2013. Tested 20 patients in March 2014 for the virus. "Potential reservoirs of EBOV, fruit bats..., are present in large parts of West Africa." 
 
 # Hsuan-Wei Wayne Lee 
 
