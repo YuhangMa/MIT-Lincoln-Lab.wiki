@@ -15,3 +15,14 @@ https://insightmaker.com/insight/34879/Ebola-IMSM-2015
 * waynelee1217
 * lyubenka
 * nryoon12
+
+### Variables
+* T = incubation period
+* alpha = rate
+* S = susceptible, not infected
+* E = exposed; infected but without serious symptoms, not contagious
+* I = infected, contagious
+* H = hospitalized, infected
+* F = funeral; dead but contagious (may be reduced out)
+* R = removed; dead and underground or recovered
+* beta_I, beta_H, beta_F = infection rates from I/H/F classes
