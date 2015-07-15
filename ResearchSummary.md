@@ -100,7 +100,7 @@ https://www.youtube.com/watch?v=UMMwgvLmN-M
 
 http://www.thelancet.com/pdfs/journals/laninf/PIIS1473-3099%2814%2971074-6.pdf
 
-This is a spatial agent-based model calibrated with a Markov chain Monte Carlo approach. It was used to estimate Ebola virus transmission parameters and investigate the effectiveness of interventions such as availability of Ebola treatment units, safe burials procedures, and household protection kits.
+This is a spatial agent-based model calibrated with a Markov chain Monte Carlo approach. It was used to estimate Ebola virus transmission parameters and investigate the effectiveness of interventions such as availability of Ebola treatment units, safe burials procedures, and household protection kits, by Random-walk Metropolis-Hastings Sampling.
 
 Data: the WHO situation reports and the Liberian Ministry of Health and Social Welfare situation
 reports
