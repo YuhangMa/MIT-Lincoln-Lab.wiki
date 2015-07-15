@@ -158,7 +158,7 @@ Aug. 8/ 14: Public Health Emergency of international concern
 -	Ro> 1 --> Infection may spread in the population and rate of spread is higher with increasingly Ro values
 -	Doubling time: Estimated on the basis of the reproduction number and serial interval
 -	After exponential growth (infection is established)  # of people at risk decrease from max Ro to a smaller net reproduction number Rt
--	Rt<1 --> Infection cannot be sustained.
+-	Rt < 1 --> Infection cannot be sustained.
 
 
 ###Results:
