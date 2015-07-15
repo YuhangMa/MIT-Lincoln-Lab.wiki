@@ -28,3 +28,7 @@
 * Timeline: from December 2013
 * Scale: weeks or days?
 * Not considering natural death, because our simulation is for a short/ instantaneous period
+
+
+## Variables
+* S: Susceptible, healthy people without Ebola
