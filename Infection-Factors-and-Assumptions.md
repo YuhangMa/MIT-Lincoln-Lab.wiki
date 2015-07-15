@@ -36,7 +36,7 @@
 * E: Exposed, people with the virus, but cannot transmit the disease, do not present symptoms
 * I: Infected, people with the virus, and can transmit it
 * R: Removed, recovered people/ died and buried.
-* H: Hospitalized, people with the virus in the hospital.
+* H: Hospitalized, people with the virus in the hospital. NEED TO DEFINE!
 * F: Funeral/ buried, people with the virus who died and can transmit it
 
 ***
