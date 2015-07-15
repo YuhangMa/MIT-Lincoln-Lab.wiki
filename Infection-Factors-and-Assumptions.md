@@ -23,12 +23,13 @@
 * Following protocols
 * Access to healthcare, lack of ambulances
 
+***
 ## Assumptions
 * Consider only 3 countries, consider as 1 region
 * Timeline: from December 2013
 * Scale: weeks or days?
 * Not considering natural death, because our simulation is for a short/ instantaneous period
 
-
+***
 ## Variables
 * S: Susceptible, healthy people without Ebola
