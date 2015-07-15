@@ -110,10 +110,6 @@ http://currents.plos.org/outbreaks/article/a-model-of-the-2014-ebola-epidemic-in
 
 The model uses classical SEIR Model but includes some unique features, e.g. the rates of transmission to susceptibles from both infectious cases and improperly handled deceased cases, the rates of reporting and isolating these cases, and the rates of recovery and mortality for these cases.
 
-### Temporal Changes in Ebola Transmission in Sierra Leone and Implications for Control Requirements: a Real-time Modelling Study (2015)
-
-http://currents.plos.org/outbreaks/article/temporal-changes-in-ebola-transmission-in-sierra-leone-and-implications-for-control-requirements-a-real-time-modelling-study/
-
 ***
 #Daniela Velez-Rendon
 * [Ebola Virus Disease in West Africa — The First 9 Months of the Epidemic and Forward Projections]
