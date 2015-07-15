@@ -42,5 +42,9 @@
 ***
 ## Flow rates
 * S --> E = beta_I.S.I + beta_H.S.H + beta_F.S.H
-* E --> I = E/T^(1-alpha),  T: incubation period, alpha: probability of patients going to the hospital
-* I --> H = E/T^(alpha), 
+* E --> I = E/T,  T: incubation period
+* I --> F = gamma_I: mortality rate
+* I --> R = lambda_I: recovery rate
+* I --> H = alpha: hospitalization rate
+* H --> F = gamma_H: mortality rate
+* H --> R = lambda_H: 
