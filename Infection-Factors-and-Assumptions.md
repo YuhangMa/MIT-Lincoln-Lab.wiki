@@ -33,7 +33,7 @@
 ***
 ## Variables
 * S: Susceptible, healthy people without Ebola
-* A: Asymptomatic, people with the virus, but cannot transmit the disease, do not present symptoms
+* E: Exposed, people with the virus, but cannot transmit the disease, do not present symptoms
 * I: Infected, people with the virus, and can transmit it
 * R: Removed, recovered people/ died and buried.
 * H: Hospitalized, people with the virus in the hospital.
