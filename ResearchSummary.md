@@ -100,6 +100,8 @@ https://www.youtube.com/watch?v=UMMwgvLmN-M
 
 http://www.thelancet.com/pdfs/journals/laninf/PIIS1473-3099%2814%2971074-6.pdf
 
+This is a spatial agent-based model calibrated with a Markov chain Monte Carlo approach. It was used to estimate Ebola virus transmission parameters and investigate the effectiveness of interventions such as availability of Ebola treatment units, safe burials procedures, and household protection kits.
+
 ### Assessing the impact of travel restrictions on international spread of the 2014 West African Ebola epidemic (2014)
 
 http://www.eurosurveillance.org/images/dynamic/EE/V19N42/art20936.pdf
