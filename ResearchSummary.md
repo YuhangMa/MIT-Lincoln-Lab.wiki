@@ -19,7 +19,7 @@ summary of stuff
 
 A nice compartmental flow here.
 
-Link: http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/ 
+http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/ 
 
 The Path of the Ebola Virus Outbreak
 
