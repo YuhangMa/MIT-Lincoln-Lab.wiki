@@ -157,7 +157,9 @@ Summary
 Link: http://onlinelibrary.wiley.com/doi/10.1111/j.1541-0420.2006.00609.x/full
 
 Summary
+
 1. Modeling setup
+
 (1). Difference system of susceptable (S), exposed (E), infected (I), recovered (R) compartments with N=S+E+I+R.
 (2). Time interval: h=1 day
 (3). Random transition rates. (S->E (B), E->I (C), E->R (D))
@@ -170,9 +172,11 @@ Summary
 -beta(t) is constant (beta_0) up to the time point when the control measures are introduced and after that decays exponentially with decay rate, q.
 
 2. Used data
+
 Daily count of ebola cses and death for 138 days collected from a region where a treatment (like protective clothes, active surveilliance, community education) has been implemented at 70th day.
 
 3. Parameter calibration and validation
+
 (1) Unknown parameters: {beta0, q, rho, gamma}
 (2) MLE and MCMC with different initialization are used and compared. 
 (3) Low sensitivity on initial values.
