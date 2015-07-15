@@ -13,11 +13,11 @@ outlines some differences between most current outbreak and the one in 70s
 
 # Emily Meissen
 ### Ebola virus: from discovery to vaccine (2003)
-http://www.nature.com/nri/journal/v3/n8/full/nri1154.html\\
+http://www.nature.com/nri/journal/v3/n8/full/nri1154.html  
 Brief history of Ebola from 1976. Mentions the different strains/species that have appeared over the years (up to 2003). Probably has some other stuff I didn't read.
 
 ### Ebola Outbreak Killed 5000 Gorillas (2006)
-http://www.sciencemag.org/content/314/5805/1564?intcmp=collection-ebola\n
+http://www.sciencemag.org/content/314/5805/1564?intcmp=collection-ebola  
 Gives an example of the apes/gorillas dying from Ebola -- similarly high fatality rate to humans.
 
 # Hsuan-Wei Wayne Lee 
