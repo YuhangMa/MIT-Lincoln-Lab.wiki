@@ -156,28 +156,24 @@ Summary
 #Nara Yoon
 Link: http://onlinelibrary.wiley.com/doi/10.1111/j.1541-0420.2006.00609.x/full
 
-Summary
-
-1. Modeling setup
-
-(1). Difference system of susceptable (S), exposed (E), infected (I), recovered (R) compartments with N=S+E+I+R.
-(2). Time interval: h=1 day
-(3). Random transition rates. (S->E (B), E->I (C), E->R (D))
+## Summary
+### Modeling setup
+1. Difference system of susceptable (S), exposed (E), infected (I), recovered (R) compartments with N=S+E+I+R.
+1. Time interval: h=1 day
+1. Random transition rates. (S->E (B), E->I (C), E->R (D))
 -Under the assumption that all individuals in the same compartment have the same probability of transition, binomial distribution is used.
 -B~bin(S(t),P(t)), C~bin(E(t),Pc), D~bin(I(t),Pr)
-(4). Transition rates (P(t),Pc,Pr)
+1. Transition rates (P(t),Pc,Pr)
 -Under the assumption that an individual spends in a compartment is exponentially distributed with average value (1/L), transition rate is 1-exp(-h/L)
 - P(t)=1-exp[-beta(t)I(t)/N h], Pc=1-exp[-rho h], Pr=1-exp[-gamma h] where 1/rho, 1/gamma are the mean incubation rate and the mean infectious period respectively.
-(5). transmission and treatment design by beta(t)
+1. transmission and treatment design by beta(t)
 -beta(t) is constant (beta_0) up to the time point when the control measures are introduced and after that decays exponentially with decay rate, q.
 
-2. Used data
-
+### Used data
 Daily count of ebola cses and death for 138 days collected from a region where a treatment (like protective clothes, active surveilliance, community education) has been implemented at 70th day.
 
-3. Parameter calibration and validation
-
-(1) Unknown parameters: {beta0, q, rho, gamma}
-(2) MLE and MCMC with different initialization are used and compared. 
-(3) Low sensitivity on initial values.
-(4) Good validation on simulated infection spread compared to data
+### Parameter calibration and validation
+1. Unknown parameters: {beta0, q, rho, gamma}
+1. MLE and MCMC with different initialization are used and compared. 
+1. Low sensitivity on initial values.
+1. Good validation on simulated infection spread compared to data
