@@ -33,14 +33,21 @@ outlines some differences between most current outbreak and the one in 70s
 - Recovery: 2 weeks to 2 months after onset of symptoms.
 - Spread: direct contact with body fluids of alive or dead primates (including humans)
 - This paper also has data (pulled from other papers) of number of cases and case fatality ratio for all 14 recorded outbreaks of Ebola
-- Previous research mentions compartmental model and chain binomial model; both estimate R0, basic reproduction number (one has the value of ; another the value of )
-- Contribution of this paper: R0 is different based on the setting so let us consider burial, hospital and community transitions so we can see how to better prevent the spread of the disease 
+- Previous research mentions compartmental model and chain binomial model; both estimate R0, basic reproduction number (one has the value of 1.34; another the value of 3.65)
+- Contribution of this paper: R0 is different based on the setting so let us consider burial, hospital and community transitions so we can see how to better prevent the spread of the disease. Estimate to be 2.7 (.5c/2.6,.4/.01h,1.8/.1b). After intervention R0 became .4 and .3
 - Use Stochastic Compartmental Model
 - Preventive Measures for previous outbreaks:
 -- burials are done by Red Cross
 -- isolation 
 -- gloves distributed to households
 -- education
+- Model included S,E(exposed to virus no symptoms), I(symptomatic), H(hospitalized), F(dead ebolians who still transmit the disease), R(cured or dead of other causes, dead of Ebola and buried)
+- Simulation: draw a time from exponential distribution with parameter lambda_i for each transition. The transition that happens is the one that has a min value to occurrence. These parameters were estimated from data or drawn from the literature.
+- After intervention, spread thru community reduced to 88 percent of its value and 12 percent for a different study. (Burial and Hospital seem to be simulated/assumed later)
+- Played with varying: -- time to intervention, -- hospitalization rate, -- efficacy of isolation, -- efficacy of intervention during burial
+- Epidemic size is affected by time to intervention, hospitalization rate, mean time between onset and hospitalization 
+- unique set of parameters can lead to epidemics of various sizes
+- considered homogeneous interaction; not household, no social network. Claim no data available. I believe it :)
 
 # Emily Meissen
 ### Ebola virus: from discovery to vaccine (2003)
