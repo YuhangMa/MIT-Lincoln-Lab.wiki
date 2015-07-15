@@ -22,3 +22,8 @@
 * International help
 * Following protocols
 * Access to healthcare, lack of ambulances
+
+## Assumptions
+* Consider only 3 countries, consider as 1 region
+* Timeline: from December 2013
+* Scale: weeks or days?
