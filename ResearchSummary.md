@@ -160,6 +160,7 @@ Assuming no change by Nov. 2/14, cumulative cases: confirmed + probable: G = 574
 ###Conclusion:
 - Rapid dissemination of the infection -->  Guinea, Liberia and Sierra Leone are highly interconnected, high cross-border traffic at the epicenter and easy connections by road between rural towns and villages and between densely populated national capitals.
 - Without drastic improvements in control measurements, the number of cases of/ deaths from EVD are expected to continue increasing from hundreds to thousands per week in the coming months
+
 ***
 
 
