@@ -9,6 +9,19 @@ has nice graphic for an intro how ebola virus works and general info symptoms et
 ### http://www.nationaljournal.com/health-care/four-reasons-why-this-ebola-outbreak-is-different-20140808
 outlines some differences between most current outbreak and the one in 70s
 ###  J. LEGRAND et al (2007). Understanding the dynamics of Ebola epidemics. Epidemiology and Infection, 135, pp 610-621. doi:10.1017/S0950268806007217. Retrieved on July 14, 2015 from http://journals.cambridge.org/download.php?file=%2FHYG%2FHYG135_04%2FS0950268806007217a.pdf&code=c9879b3e6caf3a1f8a9e7b504bdd5319
+- Ebola was discovered in 1976 and we have seen 14 outbreaks since then; 7 of these confirmed reported outbreaks were since 2000. 
+- Reservoirs: fruit bats (not well studied).
+- Vaccines and preventive measures: being developed.
+- Incubation period 1-2 weeks.
+- Symptoms: fever, asthenia, diarrhea, abdominal pain, headache, arthralgia, myalgia, sore throat, dysphagia, conjunctivitis.
+- On average, 10 days after onset the infected dies.
+- Survivors experience asthenia, hearing loss, ocular signs.
+- Recovery: 2 weeks to 2 months after onset of symptoms.
+- Spread: direct contact with body fluids of alive or dead primates (including humans)
+- This paper also has data (pulled from other papers) of number of cases and case fatality ratio for all 14 recorded outbreaks of Ebola
+- Previous research mentions compartmental model and chain binomial model; both estimate R0, basic reproduction number (one has the value of ; another the value of )
+- Contribution of this paper: R0 is different based on the setting so let us consider burial, hospital and community transitions so we can see how to better prevent the spread of the disease 
+- 
 
 
 # Emily Meissen
