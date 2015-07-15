@@ -4,4 +4,4 @@
 
 https://insightmaker.com/insight/22153/EVD-Model
 
-https://InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1
+https://insightmaker.com/insight/34871/Test
