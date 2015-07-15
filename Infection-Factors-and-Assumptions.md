@@ -31,10 +31,16 @@
 * Not considering natural death, because our simulation is for a short/ instantaneous period
 
 ***
-## Variables
+## Stocks/ Compartments 
 * S: Susceptible, healthy people without Ebola
 * E: Exposed, people with the virus, but cannot transmit the disease, do not present symptoms
 * I: Infected, people with the virus, and can transmit it
 * R: Removed, recovered people/ died and buried.
 * H: Hospitalized, people with the virus in the hospital.
 * F: Funeral/ buried, people with the virus who died and can transmit it
+
+***
+## Flow rates
+* S --> E = beta_I.S.I + beta_H.S.H + beta_F.S.H
+* E --> I = E/T^(1-alpha),  T: incubation period, alpha: probability of patients going to the hospital
+* I --> H = E/T^(alpha), 
