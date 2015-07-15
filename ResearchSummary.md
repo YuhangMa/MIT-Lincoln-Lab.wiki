@@ -27,12 +27,16 @@ Captured animals to look for an Ebola virus carrier -- identified 3 bat species.
 
 # Hsuan-Wei Wayne Lee 
 
-A nice compartmental flow here.
+### Modeling the 2014 Ebola Virus Epidemic (2015)
+http://currents.plos.org/outbreaks/article/modeling-the-2014-ebola-virus-epidemic-agent-based-simulations-temporal-analysis-and-future-predictions-for-liberia-and-sierra-leone/
+1. Agent-based simulation
+2. Equation free approach
 
+### Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia (2014)
 http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/ 
+1. Six compartments model: Susceptible (S), Exposed (E), Infectious (I), Hospitalized (F), Funeral (F) – indicating transmission from handling a diseased patient’s body, and Recovered/Removed (R).
 
 The Path of the Ebola Virus Outbreak
-
 https://www.youtube.com/watch?v=1AKsmo6NlOg
 
 
