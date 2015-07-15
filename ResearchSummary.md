@@ -90,7 +90,9 @@ An agent-­based model to investigate the epidemic dynamics of Ebola virus disea
 ### Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia (2014)
 http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/ 
 
-1. Six compartments model: Susceptible (S), Exposed (E), Infectious (I), Hospitalized (F), Funeral (F) – indicating transmission from handling a diseased patient’s body, and Recovered/Removed (R).
+1. Data from Liberia and Sierra Leone to parameterize a mathematical model of Ebola 
+2. Six compartments model: Susceptible (S), Exposed (E), Infectious (I), Hospitalized (F), Funeral (F) – indicating transmission from handling a diseased patient’s body, and Recovered/Removed (R).
+3. Model forecasts until Dec. 31, 2014 show an increasingly severe epidemic with no sign of having reached a peak
 
 ### The Path of the Ebola Virus Outbreak (Video)
 https://www.youtube.com/watch?v=1AKsmo6NlOg
