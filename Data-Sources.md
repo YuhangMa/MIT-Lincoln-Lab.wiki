@@ -1,3 +1,13 @@
+## GIS Data 
+Use shapefiles, [QGIS](http://www.qgis.org/en/site/)
+* [Administrative Boundaries](http://www.gadm.org/country)
+* [NASA Socioeconomic Vector Data](http://sedac.ciesin.columbia.edu/data/sets/browse?facets=data-type:vector)
+  * [Roads](http://sedac.ciesin.columbia.edu/data/set/groads-global-roads-open-access-v1)
+  * [Settlement Points](http://sedac.ciesin.columbia.edu/data/set/grump-v1-settlement-points)
+  * [Infant Mortality](http://sedac.ciesin.columbia.edu/data/set/povmap-global-subnational-infant-mortality-rates)
+  * [Child Malnutrition](http://sedac.ciesin.columbia.edu/data/set/povmap-global-subnational-prevalence-child-malnutrition)
+* [List of other possible data sources](http://www.diva-gis.org/gdata)
+
 ## Clinical Data
 * [CDC Diagnostic Criteria / Case Definition ](http://www.cdc.gov/vhf/ebola/healthcare-us/evaluating-patients/case-definition.html)
 
