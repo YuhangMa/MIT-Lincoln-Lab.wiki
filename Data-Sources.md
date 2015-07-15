@@ -1,3 +1,6 @@
+## Clinical Data
+* [CDC Diagnostic Criteria / Case Definition ](http://www.cdc.gov/vhf/ebola/healthcare-us/evaluating-patients/case-definition.html)
+
 ## Case reports
 * [CDC: By-country timeseries](http://www.cdc.gov/vhf/ebola/outbreaks/2014-west-africa/previous-case-counts.html)
 * [CDC: Detailed timeseries](http://apps.who.int/gho/data/node.ebola-sitrep.quick-downloads?lang=en)
