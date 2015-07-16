@@ -8,6 +8,7 @@ Use shapefiles, [QGIS](http://www.qgis.org/en/site/)
   * [Infant Mortality](http://sedac.ciesin.columbia.edu/data/set/povmap-global-subnational-infant-mortality-rates)
   * [Child Malnutrition](http://sedac.ciesin.columbia.edu/data/set/povmap-global-subnational-prevalence-child-malnutrition)
 * [List of other possible data sources](http://www.diva-gis.org/gdata)
+* ["Top 10" GIS data sources list](http://gisgeography.com/best-free-gis-data-sources-raster-vector/)
 
 ## Clinical Data
 * [CDC Diagnostic Criteria / Case Definition ](http://www.cdc.gov/vhf/ebola/healthcare-us/evaluating-patients/case-definition.html)
