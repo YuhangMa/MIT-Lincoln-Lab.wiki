@@ -8,6 +8,8 @@
 * [Ebola_Liberia: Before + After Intervention](https://insightmaker.com/insight/34929/Ebola-Liberia-before-after-intervention)
 * [Ebola_Sierra_Leone: Before + After Intervention](https://insightmaker.com/insight/34930/Ebola-Sierra-Leone-Before-After-Intervention)
 
+* https://insightmaker.com/insight/34910/Ebola-ABM-v2
+
 ### Usernames:
 * Hanmyo
 * dvelez3 
