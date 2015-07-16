@@ -1,12 +1,8 @@
-[link](InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
-
-### EVD Model-Insight Maker
-
-https://insightmaker.com/insight/22153/EVD-Model
-
-https://insightmaker.com/insight/16258/Wine-Model
-
-https://insightmaker.com/insight/34879/Ebola-IMSM-2015
+### Insight Maker Model Links
+*[Ebola IMSM 2015 model](https://insightmaker.com/insight/34879/Ebola-IMSM-2015)
+*[EVD model](https://insightmaker.com/insight/22153/EVD-Model)
+*[Wine model](https://insightmaker.com/insight/16258/Wine-Model)
+*[old link to model? (was at top of page)](http://InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
 
 ### Usernames:
 * Hanmyo
