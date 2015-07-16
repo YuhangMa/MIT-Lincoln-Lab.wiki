@@ -52,7 +52,9 @@
 ***
 ## Variables/Rates reported
 
-[Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia](http://arxiv.org/ftp/arxiv/papers/1409/1409.4607.pdf): 
+[Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia](http://currents.plos.org/outbreaks/article/obk-14-0043-modeling-the-impact-of-interventions-on-an-epidemic-of-ebola-in-sierra-leone-and-liberia/): 
 Contact rate (community, hospital, funeral), incubation period, time until hospitalization, etc. **LOOK TABLE 1 AND FIG 1**
 
 [Understanding the dynamics of Ebola epidemics](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2870608/pdf/S0950268806007217a.pdf): Similar to our model, variables and flow rates.
+
+[Ebola Models] (https://wiki.eclipse.org/Ebola_Models): Ebola model in another online tool, has the variables and flow rates
