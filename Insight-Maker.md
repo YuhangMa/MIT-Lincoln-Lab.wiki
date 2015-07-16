@@ -3,7 +3,8 @@
 * [EVD model](https://insightmaker.com/insight/22153/EVD-Model)
 * [Wine model](https://insightmaker.com/insight/16258/Wine-Model)
 * [old link to model? (was at top of page)](http://InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
-* [Ebola_Nara_Daniela](https://insightmaker.com/insight/34914/Clone-of-Ebola-DVR-v2)
+* [Ebola_Liberia](https://insightmaker.com/insight/34914/Clone-of-Ebola-DVR-v2)
+* [Ebola_Sierra Leone](https://insightmaker.com/insight/34922/Ebola-Sierra-Leone)
 
 ### Usernames:
 * Hanmyo
