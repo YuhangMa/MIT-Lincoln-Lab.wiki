@@ -7,7 +7,7 @@
 * [Ebola_Sierra Leone: Before Intervention](https://insightmaker.com/insight/34922/Ebola-Sierra-Leone)
 * [Ebola_Liberia: Before + After Intervention](https://insightmaker.com/insight/34929/Ebola-Liberia-before-after-intervention)
 * [Ebola_Sierra_Leone: Before + After Intervention](https://insightmaker.com/insight/34930/Ebola-Sierra-Leone-Before-After-Intervention)
-
+* [Ebola-Liberia-before-after-intervention-Exponential-decaying](https://insightmaker.com/insight/34936/https://insightmaker.com/insight/34936/Ebola-Liberia-before-after-intervention-Exponential-decaying)
 * https://insightmaker.com/insight/34910/Ebola-ABM-v2
 
 ### Usernames:
