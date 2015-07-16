@@ -1,6 +1,7 @@
 ## GIS Data 
 Use shapefiles, [QGIS](http://www.qgis.org/en/site/)
-* [Administrative Boundaries](http://www.gadm.org/country)
+* [Best basemaps and physical maps, use 1:10m ("large scale")](http://www.naturalearthdata.com/downloads/)
+* [Administrative Boundaries by country](http://www.gadm.org/country)
 * [NASA Socioeconomic Vector Data](http://sedac.ciesin.columbia.edu/data/sets/browse?facets=data-type:vector)
   * [Roads](http://sedac.ciesin.columbia.edu/data/set/groads-global-roads-open-access-v1)
   * [Settlement Points](http://sedac.ciesin.columbia.edu/data/set/grump-v1-settlement-points)
