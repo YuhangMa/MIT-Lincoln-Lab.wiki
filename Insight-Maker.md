@@ -3,8 +3,10 @@
 * [EVD model](https://insightmaker.com/insight/22153/EVD-Model)
 * [Wine model](https://insightmaker.com/insight/16258/Wine-Model)
 * [old link to model? (was at top of page)](http://InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
-* [Ebola_Liberia](https://insightmaker.com/insight/34914/Clone-of-Ebola-DVR-v2)
-* [Ebola_Sierra Leone](https://insightmaker.com/insight/34922/Ebola-Sierra-Leone)
+* [Ebola_Liberia: Before Intervention](https://insightmaker.com/insight/34914/Clone-of-Ebola-DVR-v2)
+* [Ebola_Sierra Leone: Before Intervention](https://insightmaker.com/insight/34922/Ebola-Sierra-Leone)
+* [Ebola_Liberia: Before + After Intervention](https://insightmaker.com/insight/34929/Ebola-Liberia-before-after-intervention)
+
 
 ### Usernames:
 * Hanmyo
