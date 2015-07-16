@@ -48,3 +48,11 @@
 * I --> H = alpha: hospitalization rate
 * H --> F = gamma_H: mortality rate
 * H --> R = lambda_H: 
+
+***
+## Variables/Rates reported
+
+[Modeling the Impact of Interventions on an Epidemic of Ebola in Sierra Leone and Liberia](http://arxiv.org/ftp/arxiv/papers/1409/1409.4607.pdf): 
+Contact rate (community, hospital, funeral), incubation period, time until hospitalization, etc. **LOOK TABLE 1 AND FIG 1**
+
+[Understanding the dynamics of Ebola epidemics](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2870608/pdf/S0950268806007217a.pdf): Similar to our model, variables and flow rates.
