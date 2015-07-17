@@ -10,6 +10,7 @@
 * [Ebola-Liberia-before-after-intervention-Exponential-decaying](https://insightmaker.com/insight/34936/https://insightmaker.com/insight/34936/Ebola-Liberia-before-after-intervention-Exponential-decaying)
 * https://insightmaker.com/insight/34910/Ebola-ABM-v2
 
+* [ABM] https://insightmaker.com/insight/34955/Clone-of-Ebola-ABM-v3
 ### Usernames:
 * Hanmyo
 * dvelez3 
