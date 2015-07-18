@@ -5,7 +5,7 @@
 * [old link to model? (was at top of page)](http://InsightMaker.com/insight/34871/embed?topBar=1&sideBar=1&zoom=1)
 * [Ebola_Liberia: Before Intervention](https://insightmaker.com/insight/34914/Clone-of-Ebola-DVR-v2)
 * [Ebola_Sierra Leone: Before Intervention](https://insightmaker.com/insight/34922/Ebola-Sierra-Leone)
-* [Ebola_Liberia: Before + After Intervention](https://insightmaker.com/insight/34929/Ebola-Liberia-before-after-intervention)
+* [Ebola_Liberia: Before + After Intervention](https://insightmaker.com/insight/34971/Ebola-Liberia-Before-After-Intervention)
 * [Ebola_Sierra_Leone: Before + After Intervention](https://insightmaker.com/insight/34930/Ebola-Sierra-Leone-Before-After-Intervention)
 * [Ebola-Liberia-before-after-intervention-Exponential-decaying](https://insightmaker.com/insight/34936/https://insightmaker.com/insight/34936/Ebola-Liberia-before-after-intervention-Exponential-decaying)
 * https://insightmaker.com/insight/34910/Ebola-ABM-v2
