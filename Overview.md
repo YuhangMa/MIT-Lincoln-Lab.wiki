@@ -7,4 +7,15 @@ Problem from John Peach
 * [Christian Gunning (NCSU)](https://www.x14n.org)
 
 ### Participants
-* [Name](webpage)
+* HL Hsuan-Wei (Wayne) Lee
+  * University of North Carolina at Chapel Hill Mathematics
+* Anzhelika Lyubenko
+  * University of Colorado Denver, Mathematical and Statistical Sciences
+* Yuhang Ma 
+  * Cornell University Operations Research
+* Emily Meissen
+  * University of Arizona Applied Mathematics
+* Daniela Velez-Rendon
+  * University of Illinois at Chicago Bioengineering
+* Nara Yoon
+  * Case Western Reserve University Mathematics, Applied Mathematics and Statistics
