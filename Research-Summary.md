@@ -60,6 +60,8 @@ III.J. LEGRAND et al (2007). Understanding the dynamics of Ebola epidemics. Epid
 - unique set of parameters can lead to epidemics of various sizes
 - considered homogeneous interaction; not household, no social network. Claim no data available. I believe it :)
 
+* [Network Class Final Paper from Stanford Students ](http://web.stanford.edu/class/cs224w/projects/cs224w-45-final.pdf)
+
 # Emily Meissen
 ### Ebola virus: from discovery to vaccine (2003)
 http://www.nature.com/nri/journal/v3/n8/full/nri1154.html  
