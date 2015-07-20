@@ -14,3 +14,4 @@ To add a figure, upload the file to google drive (or similar).  For google drive
 * [NoOutbreak](https://drive.google.com/file/d/0B0t_iT-DxePLUFhnc2RPU20zVFU/view?usp=sharing)
 * [Outbreak](https://drive.google.com/file/d/0B0t_iT-DxePLUWtRQUhiRm50ZWc/view?usp=sharing)
 * [PhasePortrait](https://drive.google.com/file/d/0B0t_iT-DxePLNDdLblhVUmRMaWs/view?usp=sharing)
+* [InterventionZoomIn](https://drive.google.com/file/d/0B0t_iT-DxePLNDJXZU13ZlE1b1k/view?usp=sharing)
